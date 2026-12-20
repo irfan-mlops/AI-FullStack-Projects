@@ -4,7 +4,7 @@ body {
     margin: 0;
     background-color: #E8EFE8;
     font-family: Arial, sans-serif;
-    color: #253D36;
+    color:black;
 }
 
 /* Profile card */
@@ -17,13 +17,13 @@ body {
     margin: 60px auto;
     background-color: #FFFFFF;
     border-radius: 16px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.75);
     text-align: center;
-    transition: transform 0.3s ease;
+    transition: transform 1s ease;
 }
 
 .card:hover {
-    transform: translateY(-5px);
+    transform: translateX(15px);
 }
 
 /* Profile image */
@@ -39,6 +39,7 @@ body {
 .name {
     font-size: 24px;
     margin: 12px 0 6px;
+    color:#52796F;
 }
 
 .role {
@@ -67,7 +68,14 @@ body {
     padding: 8px 12px;
     margin: 3px;
     border-radius: 6px;
+    transition: 1s;
 }
+
+.skill:hover{
+    background-color: #253D36;
+    color: #FFFFFF;
+}
+
 
 /* GitHub link */
 
